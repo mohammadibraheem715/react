@@ -52,9 +52,6 @@ export class AuthService {
         try {
             a
         }
-        catch(error) {
-            throw error;
-        }
-
+        
 }
 
