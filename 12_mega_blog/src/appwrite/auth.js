@@ -50,8 +50,15 @@ export class AuthService {
 
     async Logout() {
         try {
-            a
+            await this.account.deleteSessions();
+        }
+        catch(error) {
+            throw error;
+        }
         }
         
 }
 
+      const authservice = new AuthService();
+
+      export default authservice;
