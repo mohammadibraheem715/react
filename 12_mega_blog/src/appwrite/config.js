@@ -74,6 +74,13 @@ export class Service{
         }
     }
 
+    async getList() {
+        try {}
+    }
+    catch(error) {
+        throw error;
+    }
+
 }
 
 const service = new Service();
