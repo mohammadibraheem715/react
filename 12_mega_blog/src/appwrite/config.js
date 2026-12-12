@@ -74,12 +74,7 @@ export class Service{
         }
     }
 
-    async getList() {
-        try {}
-    }
-    catch(error) {
-        throw error;
-    }
+    
 
 }
 
