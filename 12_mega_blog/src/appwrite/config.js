@@ -70,11 +70,10 @@ export class Service{
             )
         }
         catch(error) {
-            throw error;
+           console.log(error)
         }
     }
 
     
 
 }
-
