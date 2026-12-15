@@ -69,10 +69,7 @@ export class Service{
                 slug
             )
         }
-        catch(error) {
-           console.log(error)
-        }
-    }
+        
 
     
 
