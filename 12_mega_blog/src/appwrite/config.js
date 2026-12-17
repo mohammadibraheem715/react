@@ -91,9 +91,14 @@ export class Service{
 
         async uploadfile(file) {
             try {
+                return await this.bucket.createFile(
+                    conf.appwriteBucketId,
+                    ID.unique,
+                    file
+                )
             }
             catch(error) {
-                conmsole.log(error)
+                console.log(error)
                 return false;
             
             }
