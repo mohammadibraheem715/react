@@ -104,6 +104,26 @@ export class Service{
             }
         }
         
+        async deleteFile(fileId) {
+            try {
+                await this.bucket.deleteFile(
+                    conf.appwriteBucketId,
+                    fileId
+                )
+                return true
+            }
+            catch(error) {
+                console.log(error)
+                return false;
+            }
+        }
+
+        async getFilePreview(fleId) {
+            return this.bucket.getFilePreview(
+                conf.appwriteBucketId,
+                fileId
+            )
+        }
         
 }
 
