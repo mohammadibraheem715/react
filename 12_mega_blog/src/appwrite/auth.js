@@ -7,7 +7,7 @@ export class AuthService {
 
     constructor() {
         this.client
-            .setEndpoint(conf.appwriteurl)
+            .setEndpoint(conf.appwriteUrl)
             .setProject(conf.appwriteProjectId);
         this.account = new Account(this.client);
     }
@@ -56,9 +56,9 @@ export class AuthService {
             throw error;
         }
         }
-        
+     
 }
 
-      const authservice = new AuthService();
+      const authService = new AuthService();
 
-      export default authservice;
+      export default authService
