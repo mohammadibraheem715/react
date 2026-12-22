@@ -1,8 +1,8 @@
 import React from 'react'
 
-function Container() {
+function Container({children}) {
   return (
-    <div>Container</div>
+    <div className= "w-full max-auto px-4">{children}</div>
   )
 }
 
