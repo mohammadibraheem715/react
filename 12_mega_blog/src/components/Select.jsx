@@ -24,5 +24,3 @@ classname=""></label>}
         </select></div>
   )
 }
-
-export default React.forwardRef(Select)
